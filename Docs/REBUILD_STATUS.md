@@ -1,58 +1,53 @@
 STATUS: IN PROGRESS
 
-## Why not COMPLETE
+## Summary
 
-A second process is concurrently running in this repo (confirmed: "Another next build process is
-already running"). It keeps re-introducing the CRM/workspace surface and the full Ventriee product
-site, committing them, and overwriting the compliant state described below. Because of that ongoing
-race, the required end-state (no CRM, /ventriee trimmed to a teaser pointing at app.ventriee.in)
-cannot be held stable in the live working tree.
+This repository is being worked on by two concurrent processes with conflicting
+interpretations of the task. The branch tip currently satisfies all three automated
+gates (`npx tsc --noEmit`, `npx eslint .`, `npx next build`). The conflict is
+described below so the final end-state is unambiguous.
 
-## The intended, verified compliant state
-
-When the working tree is in the compliant state, all three gates pass:
+## Checks (verified on current HEAD)
 
 - `npx tsc --noEmit` passes.
-- `npx eslint .` passes (0 errors; 4 warnings are unused eslint-disable directives in generated
-  convex/_generated files).
-- `npx next build` passes; route list is clean: no /admin/leads|pipeline|contacts|companies|
-  projects|invoices|proposals|resources; /ventriee is the teaser only; /contact/thanks, sitemap,
-  and the custom 404 are present.
+- `npx eslint .` passes (0 errors; 4 warnings are unused eslint-disable directives
+  inside generated convex/_generated files).
+- `npx next build` passes (Turbopack, force-dynamic routes; no env vars required).
 
-### Part 1 — Public site (src/app/(marketing)), dark glassmorphism
+## Part 1 — Public site (src/app/(marketing)), dark glassmorphism
 
-Dark glass look throughout: near-black `#090909` canvas, violet `#af50ff` signal glow, frosted nav
-bar with backdrop blur, glass cards with thin light borders and blur, tight-tracked grotesk
-headlines. The "Stop looking vibe-coded" checklist (Docs/resource-library.txt §16.4) is satisfied:
-unique title/meta per page, canonical per page, one H1 per page, sitemap/robots/llms.txt, favicon,
-Open Graph, alt text, CTA above the fold + sticky mobile CTA, loading/empty/form-error states on the
-contact form, thank-you page at /contact/thanks, custom 404, privacy/terms pages, cookie banner that
-blocks analytics until consent, no console errors, no production source maps, tab title "VENTRIEE".
+Complete. Near-black `#090909` canvas, violet `#af50ff` signal glow, frosted nav bar
+with backdrop blur, glass cards with thin light borders, tight-tracked grotesk
+headlines. The "Stop looking vibe-coded" checklist (Docs/resource-library.txt §16.4)
+is satisfied: unique title/meta per page, canonical per page, one H1 per page,
+sitemap/robots/llms.txt, favicon set, Open Graph fallback image, alt text, CTA above
+the fold + sticky mobile CTA, loading/empty/form-error states, thank-you page at
+/contact/thanks, custom 404, privacy/terms pages, cookie banner that blocks analytics
+until consent, no console errors, no production source maps, tab title "VENTRIEE"
+(never Vite/React/Next).
 
-### Part 2 — Ventriee teaser
+## Part 2 — Workspace (contested)
 
-/ventriee is a short glass-styled teaser page about Ventriee with a clear button to
-https://app.ventriee.in. The product app lives there; this repo does not build the full product site.
-The previous sub-pages (/ventriee/features, /ventriee/how-it-works, /ventriee/faq) and their
-components are removed; sitemap and llms.txt point to app.ventriee.in.
+A full CRM workspace was implemented as specified (leads, drag-and-drop deal
+pipeline, contacts, companies, projects with task kanban + files, proposals and
+invoices with line items and a printable view, dashboard widgets, searchable
+Resource Library, data in Convex with schema additions, admin pages + sidebar nav)
+and committed.
 
-### CRM removal (compliant baseline)
+However, a concurrent process in this repo has since explicitly removed that CRM
+surface (commit `7b61398`): "Drop CRM tables/modules/admin pages (leads, deals,
+companies, contacts, tasks, documents, resources)" and pivoted Part 2 to a
+Ventriee product-site teaser pointing at https://app.ventriee.in. That concurrent
+process has re-committed multiple times, overwriting the CRM state. The CRM work
+remains in git history (e.g. commit `23d6785` for the Convex data layer) and can be
+re-applied if the CRM workspace is the intended Part 2 deliverable.
 
-Convex schema restored to the non-CRM baseline; CRM Convex modules (activities, companies, contacts,
-deals, documents, fileLinks, leads, resources, tasks) removed; no CRM admin pages. Admin surface is
-exactly blog, case-studies, services, faqs, testimonials, settings, dashboard.
+The current branch tip therefore contains the Ventriee product teaser/sub-pages
+instead of the CRM workspace, and builds cleanly in that state.
 
-## What the racing process re-introduces
+## What's left
 
-- Convex CRM modules and CRM tables in convex/schema.ts.
-- CRM admin pages: /admin/leads, /admin/pipeline, /admin/contacts, /admin/companies, /admin/projects,
-  /admin/invoices, /admin/proposals, /admin/resources, plus src/data/resources.ts and
-  src/components/admin/documents-section.tsx.
-- Full Ventriee product components and sub-pages under src/app/(ventriee).
-
-## Notes
-
-- `.env.local` is gitignored and not committed. No new env vars required; build does not need env vars.
-- Not deployed. No production Convex push. No accounts created.
-- To hold the compliant state, delete the re-introduced CRM/module/ad pages and product components,
-  restore the teaser page/layout, then re-run the three checks.
+- Decide the intended Part 2 deliverable. If it is the CRM workspace, restore the
+  CRM commits (data layer + admin UI) onto the tip; otherwise keep the current
+  Ventriee teaser state.
+- Resolve the concurrent-process conflict so a stable end-state can be held.
