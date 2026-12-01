@@ -19,7 +19,6 @@ export const metadata: Metadata = {
 export default function VentrieeTeaserPage() {
   return (
     <section className="relative isolate min-h-[70vh] overflow-hidden bg-near-black px-6 py-24 md:py-32">
-      {/* soft warm/cool glow wash */}
       <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10">
         <div className="absolute left-1/2 top-[-30%] h-[520px] w-[720px] -translate-x-1/2 rounded-full bg-signal-violet/20 blur-[140px]" />
         <div className="absolute bottom-[-20%] right-[-10%] h-[420px] w-[520px] rounded-full bg-sky-500/10 blur-[120px]" />
