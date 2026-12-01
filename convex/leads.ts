@@ -15,6 +15,10 @@ export const getById = query({
   },
 });
 
+/**
+ * Public entry point: the website contact form creates a lead here.
+ * Unauthenticated by design — this is a lead capture endpoint.
+ */
 export const createLead = mutation({
   args: {
     name: v.optional(v.string()),
