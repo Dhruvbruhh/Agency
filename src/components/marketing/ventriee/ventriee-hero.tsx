@@ -1,46 +1,57 @@
 import Link from "next/link";
-import { GOOGLE_FORM_URL } from "@/lib/constants";
+import { ArrowRight, Download } from "lucide-react";
+import { VENTRIEE_DOWNLOAD_URL } from "@/lib/constants";
+import { VentrieeEditorMockup } from "./ventriee-editor-mockup";
 
 export function VentrieeHero() {
   return (
-    <section className="relative flex min-h-screen items-center overflow-hidden">
-      <div className="mx-auto max-w-[1200px] px-6 pt-32 pb-24">
+    <section className="relative overflow-hidden">
+      {/* soft glow behind hero */}
+      <div
+        aria-hidden
+        className="pointer-events-none absolute inset-0 -z-10"
+        style={{
+          background:
+            "radial-gradient(ellipse 60% 50% at 70% 20%, rgba(175,80,255,0.16), transparent 70%), radial-gradient(ellipse 50% 40% at 20% 80%, rgba(80,120,255,0.12), transparent 70%)",
+        }}
+      />
+
+      <div className="mx-auto max-w-[1280px] px-4 pt-28 pb-16 sm:px-6 sm:pt-32 lg:pt-40 lg:pb-24">
         <div className="max-w-3xl">
-          <p className="font-heading text-5xl italic leading-[0.8] tracking-[-0.03em] text-almost-white md:text-7xl lg:text-[88px]">
-            We build
+          <p className="flex items-center gap-2 font-mono text-[11px] uppercase tracking-[1.8px] text-signal-violet">
+            <span className="size-1.5 rounded-full bg-signal-violet" />
+            Local-first AI IDE
           </p>
-          <h1 className="mt-4 font-sans text-5xl font-light leading-[1.2] tracking-[-0.04em] text-almost-white md:text-7xl lg:text-[88px]">
-            Digital Products
+          <h1 className="mt-4 font-sans font-medium leading-[1.02] tracking-[-0.03em] text-almost-white" style={{ fontSize: "clamp(2.25rem,5.5vw + 0.5rem,4.75rem)" }}>
+            Plan in chat. Watch a team of AI agents build it.
           </h1>
-          <p className="mt-4 font-heading text-5xl italic leading-[0.8] tracking-[-0.03em] text-almost-white md:text-7xl lg:text-[88px]">
-            That Perform.
+          <p className="mt-6 max-w-xl font-sans font-light text-lg leading-relaxed text-steel">
+            Ventriee is a local-first IDE with a built-in conductor model. You describe what you want,
+            a team of AI agents plans and builds it in a familiar VS Code-style editor, and you review
+            every change. Works with any model or API.
           </p>
-          <p className="mt-8 max-w-lg font-sans text-[20px] font-light leading-[1.5] tracking-[-0.2px] text-steel">
-            Strategy, design, and engineering for startups and enterprises that need more than a
-            template.
-          </p>
-          <div className="mt-10 flex items-center gap-4">
-            <a
-              href={GOOGLE_FORM_URL}
+          <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
+            <Link
+              href={VENTRIEE_DOWNLOAD_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="rounded-lg border border-almost-white bg-near-black px-6 py-3 font-sans text-base font-normal text-almost-white transition-all hover:bg-almost-white hover:text-near-black"
+              className="inline-flex h-[56px] items-center justify-center gap-2 rounded-[16px] bg-signal-violet px-8 font-sans text-[15px] font-medium text-almost-white transition-all hover:-translate-y-0.5 hover:shadow-[0_0_30px_rgba(175,80,255,0.35)]"
             >
-              Start a Project
-            </a>
+              <Download className="size-4" />
+              Download Ventriee
+            </Link>
             <Link
-              href="#capabilities"
-              className="font-sans text-sm text-steel transition-colors hover:text-almost-white"
+              href="#how-it-works"
+              className="inline-flex h-[56px] items-center justify-center gap-2 rounded-[16px] border border-white/15 px-8 font-sans text-[15px] text-almost-white transition-colors hover:border-white/35"
             >
-              Explore Capabilities &rarr;
+              See how it works
+              <ArrowRight className="size-4" />
             </Link>
           </div>
         </div>
 
-        <div className="mt-24 flex items-center gap-4 border-t border-border/20 pt-8">
-          <span className="font-mono text-[10px] uppercase tracking-[1.8px] text-soft-white">
-            VENTRIEE &mdash; EST. 2024
-          </span>
+        <div className="mt-14 lg:mt-20">
+          <VentrieeEditorMockup />
         </div>
       </div>
     </section>

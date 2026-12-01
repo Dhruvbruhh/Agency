@@ -13,3 +13,9 @@ export const GOOGLE_FORM_URL =
 
 export const CTA_LABEL = "Start Project";
 export const CTA_HREF = GOOGLE_FORM_URL;
+
+// Ventriee IDE product site
+export const VENTRIEE_GITHUB_URL = "https://github.com/Dhruvbruhh/Ventriee_Studios";
+export const VENTRIEE_DOWNLOAD_URL = `${VENTRIEE_GITHUB_URL}/releases/latest`;
+export const VENTRIEE_WORKSPACE_URL = "https://workspace.ventriee.in";
+export const VENTRIEE_DASHBOARD_URL = "https://dashboard.ventriee.in";
