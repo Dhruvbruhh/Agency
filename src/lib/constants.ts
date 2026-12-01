@@ -14,9 +14,6 @@ export const GOOGLE_FORM_URL =
 export const CTA_LABEL = "Start Project";
 export const CTA_HREF = GOOGLE_FORM_URL;
 
-// Ventriee — links out to the product, workspace, and dashboard
+// Ventriee — this repo only links out to the product
 export const VENTRIEE_APP_URL = "https://app.ventriee.in";
-export const VENTRIEE_WORKSPACE_URL = "https://workspace.ventriee.in";
-export const VENTRIEE_DASHBOARD_URL = "https://dashboard.ventriee.in";
 export const VENTRIEE_GITHUB_URL = "https://github.com/Dhruvbruhh/Ventriee_Studios";
-export const VENTRIEE_DOWNLOAD_URL = `${VENTRIEE_GITHUB_URL}/releases/latest`;
