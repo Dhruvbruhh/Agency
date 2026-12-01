@@ -122,16 +122,7 @@ export function HeroSection() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.4 }}
             >
-              software that
-            </motion.h1>
-            <motion.h1
-              className="font-sans font-medium leading-[1.05] tracking-[-0.03em] text-almost-white"
-              style={{ fontSize: "clamp(2rem, 5vw + 0.5rem, 4.5rem)" }}
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.5 }}
-            >
-              businesses love to use.
+              software that businesses love to use.
             </motion.h1>
           </div>
 

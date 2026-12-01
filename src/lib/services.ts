@@ -46,7 +46,7 @@ export const SERVICE_DETAILS: Record<string, ServiceDetail> = {
     faqs: [
       {
         q: "How much does a gym website cost?",
-        a: "Gym website pricing starts at ₹XX,XXX for a basic 5-page site with class scheduling and member signup. Full-featured platforms with payment integration and access control start at ₹XX,XXX.",
+        a: "Gym website pricing is scoped to your goals, a basic 5-page site with class scheduling and member signup is the entry point. Full-featured platforms with payment integration and access control are quoted individually.",
       },
       {
         q: "How long does it take to build a gym website?",
@@ -97,7 +97,7 @@ export const SERVICE_DETAILS: Record<string, ServiceDetail> = {
     faqs: [
       {
         q: "How much does a school website cost?",
-        a: "School websites start at ₹XX,XXX for a standard brochure site with CMS. Full-featured portals with LMS integration and parent dashboards start at ₹XX,XXX.",
+        a: "School websites are scoped to your requirements: a standard brochure site with CMS is the entry point, while full-featured portals with LMS integration and parent dashboards are quoted individually.",
       },
       {
         q: "Can parents access grades and attendance online?",
@@ -147,7 +147,7 @@ export const SERVICE_DETAILS: Record<string, ServiceDetail> = {
     faqs: [
       {
         q: "How much does a restaurant website cost?",
-        a: "Restaurant websites start at ₹XX,XXX for a menu + contact site. Full-featured sites with online ordering and reservations start at ₹XX,XXX.",
+        a: "Restaurant websites are scoped to your needs: a menu + contact site is the entry point, while full-featured sites with online ordering and reservations are quoted individually.",
       },
       {
         q: "Can I update my menu myself?",
@@ -197,7 +197,7 @@ export const SERVICE_DETAILS: Record<string, ServiceDetail> = {
     faqs: [
       {
         q: "How much does a business website cost?",
-        a: "Business websites start at ₹XX,XXX for a 5-page brochure site. Multi-page sites with CMS, blog, and lead generation features start at ₹XX,XXX.",
+        a: "Business websites are scoped to your goals: a 5-page brochure site is the entry point, while multi-page sites with CMS, blog, and lead generation features are quoted individually.",
       },
       {
         q: "How long does it take?",
@@ -241,7 +241,7 @@ export const SERVICE_DETAILS: Record<string, ServiceDetail> = {
     faqs: [
       {
         q: "How much does an e-commerce website cost?",
-        a: "E-commerce sites start at ₹XX,XXX for a standard store with up to 50 products. Larger catalogs with custom features start at ₹XX,XXX.",
+        a: "E-commerce sites are scoped to your catalog: a standard store with up to 50 products is the entry point, while larger catalogs with custom features are quoted individually.",
       },
       {
         q: "Which payment gateways do you support?",
@@ -291,7 +291,7 @@ export const SERVICE_DETAILS: Record<string, ServiceDetail> = {
     faqs: [
       {
         q: "How much does a portfolio website cost?",
-        a: "Portfolio sites start at ₹XX,XXX for a single-page gallery. Multi-page sites with CMS start at ₹XX,XXX.",
+        a: "Portfolio sites are scoped to your needs: a single-page gallery is the entry point, while multi-page sites with CMS are quoted individually.",
       },
       {
         q: "Can I update my portfolio myself?",
@@ -335,7 +335,7 @@ export const SERVICE_DETAILS: Record<string, ServiceDetail> = {
     faqs: [
       {
         q: "How much does a landing page cost?",
-        a: "Single landing pages start at ₹XX,XXX. Multi-page campaign funnels start at ₹XX,XXX.",
+        a: "Single landing pages are scoped to your goals. Multi-page campaign funnels are quoted individually based on scope.",
       },
       {
         q: "How fast can you build a landing page?",
