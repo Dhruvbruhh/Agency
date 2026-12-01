@@ -57,6 +57,7 @@ export const metadata: Metadata = {
     siteName: "VENTRIEE",
     locale: "en_IN",
     type: "website",
+    images: ["/logo.png"],
   },
   robots: {
     index: true,
