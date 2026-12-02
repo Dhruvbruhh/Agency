@@ -29,7 +29,16 @@ export default async function HomePage() {
 
   return (
     <>
-      <HeroSection />
+      <HeroSection
+        shots={showreelProjects
+          .filter((p) => p.previewUrl)
+          .map((p) => ({
+            slug: p.slug,
+            name: p.name,
+            displayUrl: p.displayUrl,
+            previewUrl: p.previewUrl as string,
+          }))}
+      />
 
       <ShowreelSection projects={showreelProjects} />
 

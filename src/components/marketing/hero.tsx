@@ -2,8 +2,9 @@ import { ArrowRight } from "lucide-react";
 import { GOOGLE_FORM_URL } from "@/lib/constants";
 import { FilledActionButton } from "./filled-action-button";
 import { GhostPillButton } from "./ghost-pill-button";
+import { HeroDevices, type HeroShot } from "./hero-devices";
 
-export function HeroSection() {
+export function HeroSection({ shots = [] }: { shots?: HeroShot[] }) {
   return (
     <section className="relative flex min-h-screen w-full items-center overflow-hidden md:min-h-[82svh]">
       {/* Near-black base */}
@@ -38,12 +39,16 @@ export function HeroSection() {
         style={{ background: "radial-gradient(ellipse at center, transparent 0%, #090909 85%)" }}
       />
 
-      <div className="relative z-10 mx-auto flex min-h-screen w-full max-w-[1280px] flex-col px-4 pt-[96px] pb-48 sm:px-6 sm:pt-[108px] lg:pt-[120px]">
+      <div className="relative z-10 mx-auto flex min-h-screen w-full max-w-[1280px] flex-col px-20 pt-[96px] pb-48 sm:px-24 sm:pt-[108px] lg:pt-[120px]">
         <p className="font-mono text-[11px] uppercase tracking-[1.8px] text-signal-violet">
           Software development agency
         </p>
 
-        <div className="mt-auto flex w-full flex-col gap-40 pt-14 lg:flex-row lg:items-end lg:justify-between lg:gap-48">
+        <div className="flex flex-1 items-center py-40">
+          <HeroDevices shots={shots} />
+        </div>
+
+        <div className="flex w-full flex-col gap-40 lg:flex-row lg:items-end lg:justify-between lg:gap-48">
           {/* Headline + subhead, anchored bottom-left */}
           <div className="max-w-4xl">
             <h1 className="font-sans font-medium leading-[1.02] tracking-[-0.03em] text-almost-white text-hero-desktop">
