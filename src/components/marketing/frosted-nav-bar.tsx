@@ -97,7 +97,7 @@ export function FrostedNavBar({
       <div className="px-3 pt-3 sm:px-4 sm:pt-4">
         <div
           className={`
-            relative mx-auto flex h-14 max-w-fit items-center gap-2 rounded-full border px-3 backdrop-blur-xl transition-all duration-300 sm:gap-3 sm:px-4
+            relative mx-auto flex h-14 w-full max-w-[920px] items-center gap-8 rounded-full border pr-8 pl-20 backdrop-blur-xl transition-all duration-300 sm:gap-12
             ${
               scrolled
                 ? "border-white/[0.1] bg-black/50 shadow-[0_8px_40px_rgba(0,0,0,0.5)]"
@@ -112,7 +112,7 @@ export function FrostedNavBar({
 
           {/* Desktop nav */}
           <nav
-            className="hidden items-center justify-center gap-6 md:flex lg:gap-8"
+            className="hidden flex-1 items-center justify-center gap-24 md:flex lg:gap-32"
             aria-label="Main navigation"
           >
             {links.map((link) => {
