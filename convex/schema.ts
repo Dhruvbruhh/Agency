@@ -124,7 +124,4 @@ export default defineSchema({
     after: v.optional(v.any()),
     ip: v.optional(v.string()),
   }),
-
-
-});;
-
+});
