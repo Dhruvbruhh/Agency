@@ -3,6 +3,8 @@
 import { motion } from "framer-motion";
 import { ArrowRight, Zap, Target, Shield, Sparkles } from "lucide-react";
 import { GOOGLE_FORM_URL } from "@/lib/constants";
+import { FilledActionButton } from "./filled-action-button";
+import { GhostPillButton } from "./ghost-pill-button";
 
 const cards = [
   {
@@ -24,11 +26,26 @@ const cards = [
 
 export function ProjectCTA() {
   return (
-    <section className="relative mx-auto max-w-[900px] overflow-hidden px-4 py-20 sm:px-6 sm:py-28 lg:py-36">
-      {/* Background blobs */}
+    <section className="relative mx-auto max-w-[900px] overflow-hidden px-5 py-[80px] lg:py-[128px]">
+      {/* Background blobs + rotating conic gradient ring */}
       <div className="pointer-events-none absolute inset-0 -z-10 overflow-hidden">
         <div className="absolute left-1/2 top-1/3 h-[500px] w-[500px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-signal-violet/3 blur-[120px]" />
         <div className="absolute right-0 top-2/3 h-[300px] w-[300px] rounded-full bg-signal-violet/2 blur-[80px]" />
+        <div className="absolute left-1/2 top-1/2 h-[560px] w-[560px] -translate-x-1/2 -translate-y-1/2">
+          <div
+            className="h-full w-full rounded-full"
+            style={{
+              background:
+                "conic-gradient(from 0deg, transparent 0deg, rgba(175,80,255,0.28) 50deg, rgba(139,92,246,0.12) 110deg, transparent 180deg, transparent 360deg)",
+              WebkitMaskImage:
+                "radial-gradient(farthest-side, transparent 0, transparent calc(100% - 150px), #000 calc(100% - 148px))",
+              maskImage:
+                "radial-gradient(farthest-side, transparent 0, transparent calc(100% - 150px), #000 calc(100% - 148px))",
+              animation: "ring-spin 30s linear infinite",
+              filter: "blur(2px)",
+            }}
+          />
+        </div>
       </div>
 
       <div className="flex flex-col items-center text-center">
@@ -63,29 +80,25 @@ export function ProjectCTA() {
           questionnaire.
         </motion.p>
 
-        {/* Buttons */}
+        {/* Pill CTAs */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.3 }}
-          className="mt-8 flex w-full flex-col items-center gap-4 sm:flex-row sm:justify-center"
+          className="mt-8 flex w-full flex-col items-center gap-4 sm:w-auto sm:flex-row sm:justify-center"
         >
-          <a
+          <FilledActionButton
             href={GOOGLE_FORM_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="group relative inline-flex h-[60px] w-full items-center justify-center gap-2 overflow-hidden whitespace-nowrap rounded-full bg-gradient-to-r from-signal-violet to-[#8b3fdb] px-12 font-sans text-[15px] font-medium text-almost-white transition-all duration-300 hover:scale-[1.02] hover:shadow-[0_0_40px_rgba(175,80,255,0.4)] sm:w-auto"
+            className="w-full sm:w-auto"
           >
             Start Your Project
-            <ArrowRight className="size-4 shrink-0 transition-all duration-300 group-hover:translate-x-1" />
-          </a>
-
-          <a
-            href="mailto:ventriee.contact@gmail.com"
-            className="inline-flex h-[60px] w-full items-center justify-center whitespace-nowrap rounded-full border border-white/[0.12] bg-white/[0.03] px-10 font-sans text-[15px] text-steel transition-all duration-300 hover:-translate-y-0.5 hover:border-almost-white/30 hover:text-almost-white sm:w-auto"
-          >
+            <ArrowRight className="size-16" />
+          </FilledActionButton>
+          <GhostPillButton href="mailto:ventriee.contact@gmail.com" className="w-full sm:w-auto">
             Email Us
-          </a>
+          </GhostPillButton>
         </motion.div>
 
         {/* Trust indicators */}
@@ -125,7 +138,7 @@ export function ProjectCTA() {
               className="group rounded-[19.2px] border border-white/[0.08] bg-white/[0.02] p-6 transition-all duration-300 hover:-translate-y-0.5 hover:border-signal-violet/20 hover:bg-signal-violet/[0.03]"
             >
               <div className="inline-flex size-10 items-center justify-center rounded-[10px] bg-signal-violet/10">
-                <Icon className="size-4 text-signal-violet" />
+                <Icon className="size-16 text-signal-violet" />
               </div>
               <h3 className="mt-4 font-sans text-sm font-medium text-almost-white">{card.title}</h3>
               <p className="mt-1.5 font-sans text-sm leading-relaxed text-steel">

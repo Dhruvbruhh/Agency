@@ -4,6 +4,7 @@ import { HeroSection } from "@/components/marketing/hero";
 import { ShowreelSection } from "@/components/showreel";
 import { StatementSection } from "@/components/marketing/statement-section";
 import { TrustSection } from "@/components/marketing/trust-section";
+import { ClientMarquee } from "@/components/marketing/client-marquee";
 import { WhyWorkWithUs } from "@/components/marketing/why-work-with-us";
 import { ServicesSection } from "@/components/marketing/services-section";
 import { ProcessSection } from "@/components/marketing/process-section";
@@ -45,6 +46,8 @@ export default async function HomePage() {
       <StatementSection />
 
       <TrustSection />
+
+      <ClientMarquee />
 
       <WhyWorkWithUs />
 

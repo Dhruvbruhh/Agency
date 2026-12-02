@@ -2,6 +2,7 @@
 
 import { useRef } from "react";
 import { motion, useReducedMotion, useScroll, useTransform } from "framer-motion";
+import { RadialGlow } from "./section-backdrops";
 
 const STATEMENT =
   "We are a small, senior team that ships fast, keeps pricing fixed, and puts you in direct contact with the people doing the work.";
@@ -42,7 +43,8 @@ export function StatementSection() {
   const words = STATEMENT.split(" ");
 
   return (
-    <section className="mx-auto max-w-4xl px-4 py-[64px] sm:px-6 md:py-[80px] lg:py-[120px]">
+    <section className="relative mx-auto max-w-4xl px-5 py-[80px] lg:py-[128px]">
+      <RadialGlow />
       <p
         ref={ref}
         className="text-center font-sans text-[clamp(1.5rem,3.2vw+0.5rem,2.75rem)] leading-snug tracking-tight text-steel"
