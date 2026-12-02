@@ -18,7 +18,7 @@ export const SERVICE_DETAILS: Record<string, ServiceDetail> = {
     slug: "gym-website-development",
     title: "Gym Website Development",
     headline: "Websites That Grow Your Gym Business",
-    seoTitle: "Gym Website Development | VENTRIEE",
+    seoTitle: "Gym Website Development",
     seoDesc:
       "Get a fast, modern website for your gym. Member management, class scheduling, online booking, and payment integration — built for fitness businesses.",
     h1: "Gym Website Development Services",
@@ -46,7 +46,7 @@ export const SERVICE_DETAILS: Record<string, ServiceDetail> = {
     faqs: [
       {
         q: "How much does a gym website cost?",
-        a: "Gym website pricing starts at ₹XX,XXX for a basic 5-page site with class scheduling and member signup. Full-featured platforms with payment integration and access control start at ₹XX,XXX.",
+        a: "Gym website pricing is scoped to your goals, a basic 5-page site with class scheduling and member signup is the entry point. Full-featured platforms with payment integration and access control are quoted individually.",
       },
       {
         q: "How long does it take to build a gym website?",
@@ -69,7 +69,7 @@ export const SERVICE_DETAILS: Record<string, ServiceDetail> = {
     slug: "school-website-development",
     title: "School Website Development",
     headline: "Modern Websites for Educational Institutions",
-    seoTitle: "School Website Development | VENTRIEE",
+    seoTitle: "School Website Development",
     seoDesc:
       "Professional websites for schools, colleges, and educational institutions. LMS integration, parent portals, event calendars, and enrollment management.",
     h1: "School Website Development Services",
@@ -97,7 +97,7 @@ export const SERVICE_DETAILS: Record<string, ServiceDetail> = {
     faqs: [
       {
         q: "How much does a school website cost?",
-        a: "School websites start at ₹XX,XXX for a standard brochure site with CMS. Full-featured portals with LMS integration and parent dashboards start at ₹XX,XXX.",
+        a: "School websites are scoped to your requirements: a standard brochure site with CMS is the entry point, while full-featured portals with LMS integration and parent dashboards are quoted individually.",
       },
       {
         q: "Can parents access grades and attendance online?",
@@ -119,7 +119,7 @@ export const SERVICE_DETAILS: Record<string, ServiceDetail> = {
     slug: "restaurant-website-development",
     title: "Restaurant Website Development",
     headline: "Websites That Bring More Diners In",
-    seoTitle: "Restaurant Website Development | VENTRIEE",
+    seoTitle: "Restaurant Website Development",
     seoDesc:
       "Modern restaurant websites with online ordering, reservation systems, menu management, and SEO optimization. Built to attract more customers and streamline operations.",
     h1: "Restaurant Website Development Services",
@@ -147,7 +147,7 @@ export const SERVICE_DETAILS: Record<string, ServiceDetail> = {
     faqs: [
       {
         q: "How much does a restaurant website cost?",
-        a: "Restaurant websites start at ₹XX,XXX for a menu + contact site. Full-featured sites with online ordering and reservations start at ₹XX,XXX.",
+        a: "Restaurant websites are scoped to your needs: a menu + contact site is the entry point, while full-featured sites with online ordering and reservations are quoted individually.",
       },
       {
         q: "Can I update my menu myself?",
@@ -169,7 +169,7 @@ export const SERVICE_DETAILS: Record<string, ServiceDetail> = {
     slug: "business-website-development",
     title: "Business Website Development",
     headline: "Professional Websites That Build Credibility",
-    seoTitle: "Business Website Development | VENTRIEE",
+    seoTitle: "Business Website Development",
     seoDesc:
       "Custom business websites for startups, clinics, hotels, agencies, and local businesses. Fast, modern, and built to generate leads.",
     h1: "Business Website Development Services",
@@ -197,7 +197,7 @@ export const SERVICE_DETAILS: Record<string, ServiceDetail> = {
     faqs: [
       {
         q: "How much does a business website cost?",
-        a: "Business websites start at ₹XX,XXX for a 5-page brochure site. Multi-page sites with CMS, blog, and lead generation features start at ₹XX,XXX.",
+        a: "Business websites are scoped to your goals: a 5-page brochure site is the entry point, while multi-page sites with CMS, blog, and lead generation features are quoted individually.",
       },
       {
         q: "How long does it take?",
@@ -213,7 +213,7 @@ export const SERVICE_DETAILS: Record<string, ServiceDetail> = {
     slug: "ecommerce-website-development",
     title: "E-Commerce Website Development",
     headline: "Online Stores That Sell",
-    seoTitle: "E-Commerce Website Development | VENTRIEE",
+    seoTitle: "E-Commerce Website Development",
     seoDesc:
       "Custom e-commerce websites with product management, payment processing, inventory tracking, and SEO. Built for scale with modern tech.",
     h1: "E-Commerce Website Development Services",
@@ -241,7 +241,7 @@ export const SERVICE_DETAILS: Record<string, ServiceDetail> = {
     faqs: [
       {
         q: "How much does an e-commerce website cost?",
-        a: "E-commerce sites start at ₹XX,XXX for a standard store with up to 50 products. Larger catalogs with custom features start at ₹XX,XXX.",
+        a: "E-commerce sites are scoped to your catalog: a standard store with up to 50 products is the entry point, while larger catalogs with custom features are quoted individually.",
       },
       {
         q: "Which payment gateways do you support?",
@@ -263,7 +263,7 @@ export const SERVICE_DETAILS: Record<string, ServiceDetail> = {
     slug: "portfolio-website-development",
     title: "Portfolio Website Development",
     headline: "Showcase Your Work, Land More Clients",
-    seoTitle: "Portfolio Website Development | VENTRIEE",
+    seoTitle: "Portfolio Website Development",
     seoDesc:
       "Custom portfolio websites for designers, photographers, artists, freelancers, and creatives. Beautiful, fast, and built to impress.",
     h1: "Portfolio Website Development Services",
@@ -291,7 +291,7 @@ export const SERVICE_DETAILS: Record<string, ServiceDetail> = {
     faqs: [
       {
         q: "How much does a portfolio website cost?",
-        a: "Portfolio sites start at ₹XX,XXX for a single-page gallery. Multi-page sites with CMS start at ₹XX,XXX.",
+        a: "Portfolio sites are scoped to your needs: a single-page gallery is the entry point, while multi-page sites with CMS are quoted individually.",
       },
       {
         q: "Can I update my portfolio myself?",
@@ -307,7 +307,7 @@ export const SERVICE_DETAILS: Record<string, ServiceDetail> = {
     slug: "landing-page-design",
     title: "Landing Page Design",
     headline: "High-Converting Landing Pages",
-    seoTitle: "Landing Page Design | VENTRIEE",
+    seoTitle: "Landing Page Design",
     seoDesc:
       "Conversion-optimized landing pages for product launches, promotions, lead generation, and marketing campaigns. Built with Framer Motion for stunning animations.",
     h1: "Landing Page Design Services",
@@ -335,7 +335,7 @@ export const SERVICE_DETAILS: Record<string, ServiceDetail> = {
     faqs: [
       {
         q: "How much does a landing page cost?",
-        a: "Single landing pages start at ₹XX,XXX. Multi-page campaign funnels start at ₹XX,XXX.",
+        a: "Single landing pages are scoped to your goals. Multi-page campaign funnels are quoted individually based on scope.",
       },
       {
         q: "How fast can you build a landing page?",

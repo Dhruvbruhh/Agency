@@ -1,0 +1,29 @@
+# VENTRIEE
+
+VENTRIEE is a software development agency building custom websites, SaaS platforms, AI products, mobile apps, and brand design for startups, creators, and growing businesses.
+
+## About
+
+We are a small, senior team of designers and engineers. We build fast, modern digital products that businesses genuinely enjoy using, with a focus on evidence-based decisions, simplicity, and transparency.
+
+## Content
+
+- Services: /services (gym, school, restaurant, business, e-commerce, portfolio websites; landing page design)
+- Work & case studies: /work
+- Process: /process
+- Blog: /blog
+- About: /about
+- Contact: /contact
+- Privacy policy: /privacy
+- Terms: /terms
+- Ventriee (local-first AI IDE): /ventriee
+
+## Ventriee
+
+Ventriee is a local-first AI IDE. Plan in chat, let a team of AI agents build it in a VS Code-style editor, and review every change. It works with any model or API. The product lives at app.ventriee.in — this site links out to it.
+
+## Key facts
+
+- Based in India, working worldwide.
+- Contact: ventriee.contact@gmail.com
+- Stack: Next.js, React, TypeScript, Tailwind CSS, Convex, deployed on Cloudflare.
