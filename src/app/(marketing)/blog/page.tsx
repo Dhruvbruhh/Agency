@@ -5,11 +5,11 @@ import { api } from "@/lib/convex/api";
 import { AnimatedSection } from "@/components/marketing/animated-section";
 
 export const metadata: Metadata = {
-  title: "Blog — Web Development Insights & Guides | VENTRIEE",
+  title: "Blog",
   description:
     "Learn about web development, website design, SEO, and digital strategy. Guides for gyms, schools, restaurants, and local business owners.",
   openGraph: {
-    title: "Blog | VENTRIEE",
+    title: "Blog | Ventriee",
     description: "Web development insights, guides, and resources for business owners.",
   },
 };

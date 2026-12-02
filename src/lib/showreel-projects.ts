@@ -206,6 +206,7 @@ export function buildShowreelProjects(
       previewMode: facts.previewMode,
       previewUrl: previews[project.slug] ?? null,
       displayUrl: displayUrl(project.url),
+      blocksFraming: project.blocksFraming,
     };
   });
 }

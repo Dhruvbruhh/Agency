@@ -27,7 +27,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: `${project.name} — Case Study`,
     description: study.intro.slice(0, 160),
     openGraph: {
-      title: `${project.name} Case Study | VENTRIEE`,
+      title: `${project.name} — Case Study | Ventriee`,
       description: study.intro.slice(0, 160),
     },
   };
@@ -99,7 +99,7 @@ export default async function CaseStudyPage({ params }: Props) {
               <Globe className="size-3.5" />
               {cleanUrl}
             </a>
-            <span className="font-mono text-[10px] uppercase tracking-[1.2px] text-graphite">
+            <span className="font-mono text-[10px] uppercase tracking-[1.2px] text-steel">
               Tech
             </span>
             <div className="flex flex-wrap gap-1.5">

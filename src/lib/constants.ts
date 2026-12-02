@@ -6,7 +6,7 @@ export const NAV_LINKS = [
   { label: "Contact", href: "/contact" },
 ];
 
-export const SITE_NAME = "VENTRIEE";
+export const SITE_NAME = "Ventriee";
 
 export const GOOGLE_FORM_URL =
   "https://docs.google.com/forms/d/e/1FAIpQLSdw4IlcSamgm0OX-hQ-oG8ZdROOXnBV7JsohBDIcNex98Zsfw/viewform?usp=sharing&ouid=104155249190921591426";

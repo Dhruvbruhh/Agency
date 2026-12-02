@@ -6,7 +6,7 @@ import {
   SMAAEffect,
   SMAAPreset,
 } from "postprocessing";
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import * as THREE from "three";
 import "./hyperspeed.css";
 
@@ -1232,8 +1232,20 @@ const DEFAULT_EFFECT_OPTIONS: EffectOptions = {
 export default function Hyperspeed({ effectOptions = {} }: HyperspeedProps) {
   const hyperspeed = useRef<HTMLDivElement>(null);
   const appRef = useRef<App | null>(null);
+  // Probe WebGL once at first render; fall back to a static gradient when unavailable.
+  const [failed] = useState(() => {
+    if (typeof window === "undefined") return false;
+    try {
+      const canvas = document.createElement("canvas");
+      return !(canvas.getContext("webgl2") || canvas.getContext("webgl"));
+    } catch {
+      return true;
+    }
+  });
 
   useEffect(() => {
+    if (failed) return;
+
     if (appRef.current) {
       appRef.current.dispose();
       appRef.current = null;
@@ -1246,29 +1258,61 @@ export default function Hyperspeed({ effectOptions = {} }: HyperspeedProps) {
     const container = hyperspeed.current;
     if (!container) return;
 
-    const mergedColors = { ...DEFAULT_EFFECT_OPTIONS.colors, ...(effectOptions.colors || {}) };
-    const options: EffectOptions = {
-      ...DEFAULT_EFFECT_OPTIONS,
-      ...effectOptions,
-      distortion:
-        typeof effectOptions.distortion === "string" && distortions[effectOptions.distortion]
-          ? distortions[effectOptions.distortion]
-          : DEFAULT_EFFECT_OPTIONS.distortion,
-      colors: mergedColors,
-    };
-
-    const myApp = new App(container, options);
-    appRef.current = myApp;
-    myApp.loadAssets().then(() => myApp.init());
-
-    return () => {
+    let disposed = false;
+    const dispose = () => {
       if (appRef.current) {
         appRef.current.dispose();
         appRef.current = null;
       }
+      const el = hyperspeed.current;
+      if (el) while (el.firstChild) el.removeChild(el.firstChild);
+    };
+
+    try {
+      const mergedColors = { ...DEFAULT_EFFECT_OPTIONS.colors, ...(effectOptions.colors || {}) };
+      const options: EffectOptions = {
+        ...DEFAULT_EFFECT_OPTIONS,
+        ...effectOptions,
+        distortion:
+          typeof effectOptions.distortion === "string" && distortions[effectOptions.distortion]
+            ? distortions[effectOptions.distortion]
+            : DEFAULT_EFFECT_OPTIONS.distortion,
+        colors: mergedColors,
+      };
+
+      const myApp = new App(container, options);
+      appRef.current = myApp;
+      myApp.loadAssets().then(() => {
+        if (disposed) return;
+        try {
+          myApp.init();
+        } catch {
+          dispose();
+        }
+      });
+    } catch {
+      dispose();
+    }
+
+    return () => {
+      disposed = true;
+      dispose();
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
+
+  if (failed) {
+    return (
+      <div
+        aria-hidden
+        className="absolute inset-0"
+        style={{
+          background:
+            "radial-gradient(ellipse at 50% 40%, rgba(175,80,255,0.22), rgba(9,9,9,0.6) 55%, #090909 100%)",
+        }}
+      />
+    );
+  }
 
   return <div ref={hyperspeed} id="hyperspeed" />;
 }

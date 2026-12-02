@@ -7,6 +7,8 @@ export interface ProjectCard {
   status: "Live" | "WIP";
   previewUrl?: string | null;
   previewBlurDataUrl?: string;
+  /** Site sends CSP frame-ancestors, so never iframe it; show a static preview instead. */
+  blocksFraming?: boolean;
 }
 
 export const PROJECTS: ProjectCard[] = [
@@ -17,6 +19,7 @@ export const PROJECTS: ProjectCard[] = [
     category: "Portfolio Website",
     description: "Creative portfolio showcasing advertising, marketing, and production work.",
     status: "Live",
+    blocksFraming: true,
   },
   {
     slug: "twoplus",
@@ -26,6 +29,7 @@ export const PROJECTS: ProjectCard[] = [
     description:
       "Gym management workspace for independent gyms — members, memberships, payments, attendance, and payroll in one app designed to run on a phone at the front desk.",
     status: "Live",
+    blocksFraming: true,
   },
   {
     slug: "seven-greens",

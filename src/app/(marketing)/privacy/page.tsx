@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | VENTRIEE",
-  description: "How VENTRIEE collects, uses, and protects your information.",
+  title: "Privacy Policy",
+  description: "How Ventriee collects, uses, and protects your information.",
   alternates: { canonical: "/privacy" },
   openGraph: {
-    title: "Privacy Policy | VENTRIEE",
-    description: "How VENTRIEE collects, uses, and protects your information.",
+    title: "Privacy Policy | Ventriee",
+    description: "How Ventriee collects, uses, and protects your information.",
   },
 };
 
@@ -38,11 +38,13 @@ export default function PrivacyPage() {
         </section>
 
         <section>
-          <h2 className="font-sans text-xl font-medium text-almost-white">How we use your information</h2>
+          <h2 className="font-sans text-xl font-medium text-almost-white">
+            How we use your information
+          </h2>
           <p className="mt-3 font-sans text-sm leading-relaxed text-steel">
-            We use the information you provide to respond to enquiries, prepare proposals, and deliver
-            our services. We do not share your personal data with third parties except where required
-            to deliver the service you requested.
+            We use the information you provide to respond to enquiries, prepare proposals, and
+            deliver our services. We do not share your personal data with third parties except where
+            required to deliver the service you requested.
           </p>
         </section>
 

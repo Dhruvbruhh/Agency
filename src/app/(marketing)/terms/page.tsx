@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Terms of Service | VENTRIEE",
-  description: "The terms that govern the use of the VENTRIEE website and services.",
+  title: "Terms of Service",
+  description: "The terms that govern the use of the Ventriee website and services.",
   alternates: { canonical: "/terms" },
   openGraph: {
-    title: "Terms of Service | VENTRIEE",
-    description: "The terms that govern the use of the VENTRIEE website and services.",
+    title: "Terms of Service | Ventriee",
+    description: "The terms that govern the use of the Ventriee website and services.",
   },
 };
 
@@ -22,32 +22,37 @@ export default function TermsPage() {
         <section>
           <h2 className="font-sans text-xl font-medium text-almost-white">Use of this website</h2>
           <p className="mt-3 font-sans text-sm leading-relaxed text-steel">
-            This website is provided for information about VENTRIEE and its services. You agree to use
-            it lawfully and not to attempt to disrupt or compromise its operation.
+            This website is provided for information about VENTRIEE and its services. You agree to
+            use it lawfully and not to attempt to disrupt or compromise its operation.
           </p>
         </section>
 
         <section>
-          <h2 className="font-sans text-xl font-medium text-almost-white">Proposals &amp; engagements</h2>
+          <h2 className="font-sans text-xl font-medium text-almost-white">
+            Proposals &amp; engagements
+          </h2>
           <p className="mt-3 font-sans text-sm leading-relaxed text-steel">
             Specific terms for a project are agreed in a written proposal signed by both parties. In
-            the event of any conflict, the signed proposal takes precedence over these general terms.
+            the event of any conflict, the signed proposal takes precedence over these general
+            terms.
           </p>
         </section>
 
         <section>
           <h2 className="font-sans text-xl font-medium text-almost-white">Intellectual property</h2>
           <p className="mt-3 font-sans text-sm leading-relaxed text-steel">
-            All content on this website is the property of VENTRIEE unless stated otherwise. Deliverables
-            we build for clients are owned by the client upon full payment.
+            All content on this website is the property of VENTRIEE unless stated otherwise.
+            Deliverables we build for clients are owned by the client upon full payment.
           </p>
         </section>
 
         <section>
-          <h2 className="font-sans text-xl font-medium text-almost-white">Limitation of liability</h2>
+          <h2 className="font-sans text-xl font-medium text-almost-white">
+            Limitation of liability
+          </h2>
           <p className="mt-3 font-sans text-sm leading-relaxed text-steel">
-            VENTRIEE is not liable for indirect or consequential damages arising from the use of this
-            website or our services, to the maximum extent permitted by law.
+            VENTRIEE is not liable for indirect or consequential damages arising from the use of
+            this website or our services, to the maximum extent permitted by law.
           </p>
         </section>
 

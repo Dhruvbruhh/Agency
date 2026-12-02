@@ -18,7 +18,7 @@ export const SERVICE_DETAILS: Record<string, ServiceDetail> = {
     slug: "gym-website-development",
     title: "Gym Website Development",
     headline: "Websites That Grow Your Gym Business",
-    seoTitle: "Gym Website Development | VENTRIEE",
+    seoTitle: "Gym Website Development",
     seoDesc:
       "Get a fast, modern website for your gym. Member management, class scheduling, online booking, and payment integration — built for fitness businesses.",
     h1: "Gym Website Development Services",
@@ -69,7 +69,7 @@ export const SERVICE_DETAILS: Record<string, ServiceDetail> = {
     slug: "school-website-development",
     title: "School Website Development",
     headline: "Modern Websites for Educational Institutions",
-    seoTitle: "School Website Development | VENTRIEE",
+    seoTitle: "School Website Development",
     seoDesc:
       "Professional websites for schools, colleges, and educational institutions. LMS integration, parent portals, event calendars, and enrollment management.",
     h1: "School Website Development Services",
@@ -119,7 +119,7 @@ export const SERVICE_DETAILS: Record<string, ServiceDetail> = {
     slug: "restaurant-website-development",
     title: "Restaurant Website Development",
     headline: "Websites That Bring More Diners In",
-    seoTitle: "Restaurant Website Development | VENTRIEE",
+    seoTitle: "Restaurant Website Development",
     seoDesc:
       "Modern restaurant websites with online ordering, reservation systems, menu management, and SEO optimization. Built to attract more customers and streamline operations.",
     h1: "Restaurant Website Development Services",
@@ -169,7 +169,7 @@ export const SERVICE_DETAILS: Record<string, ServiceDetail> = {
     slug: "business-website-development",
     title: "Business Website Development",
     headline: "Professional Websites That Build Credibility",
-    seoTitle: "Business Website Development | VENTRIEE",
+    seoTitle: "Business Website Development",
     seoDesc:
       "Custom business websites for startups, clinics, hotels, agencies, and local businesses. Fast, modern, and built to generate leads.",
     h1: "Business Website Development Services",
@@ -213,7 +213,7 @@ export const SERVICE_DETAILS: Record<string, ServiceDetail> = {
     slug: "ecommerce-website-development",
     title: "E-Commerce Website Development",
     headline: "Online Stores That Sell",
-    seoTitle: "E-Commerce Website Development | VENTRIEE",
+    seoTitle: "E-Commerce Website Development",
     seoDesc:
       "Custom e-commerce websites with product management, payment processing, inventory tracking, and SEO. Built for scale with modern tech.",
     h1: "E-Commerce Website Development Services",
@@ -263,7 +263,7 @@ export const SERVICE_DETAILS: Record<string, ServiceDetail> = {
     slug: "portfolio-website-development",
     title: "Portfolio Website Development",
     headline: "Showcase Your Work, Land More Clients",
-    seoTitle: "Portfolio Website Development | VENTRIEE",
+    seoTitle: "Portfolio Website Development",
     seoDesc:
       "Custom portfolio websites for designers, photographers, artists, freelancers, and creatives. Beautiful, fast, and built to impress.",
     h1: "Portfolio Website Development Services",
@@ -307,7 +307,7 @@ export const SERVICE_DETAILS: Record<string, ServiceDetail> = {
     slug: "landing-page-design",
     title: "Landing Page Design",
     headline: "High-Converting Landing Pages",
-    seoTitle: "Landing Page Design | VENTRIEE",
+    seoTitle: "Landing Page Design",
     seoDesc:
       "Conversion-optimized landing pages for product launches, promotions, lead generation, and marketing campaigns. Built with Framer Motion for stunning animations.",
     h1: "Landing Page Design Services",

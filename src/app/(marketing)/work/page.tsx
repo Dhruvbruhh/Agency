@@ -4,11 +4,11 @@ import { getWebsitePreview } from "@/lib/preview";
 import { buildShowreelProjects } from "@/lib/showreel-projects";
 
 export const metadata: Metadata = {
-  title: "Our Work — Web Development Portfolio | VENTRIEE",
+  title: "Our Work",
   description:
     "See our portfolio of websites for gyms, sports academies, insurance platforms, and local businesses. Real projects, real results.",
   openGraph: {
-    title: "Our Work | VENTRIEE",
+    title: "Our Work | Ventriee",
     description: "Portfolio of custom websites for businesses across industries.",
   },
 };

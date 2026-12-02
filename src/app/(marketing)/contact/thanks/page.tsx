@@ -3,7 +3,7 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Thank You | VENTRIEE",
+  title: "Thank You",
   description: "Thanks for reaching out. We'll get back to you shortly.",
   robots: { index: false, follow: false },
 };
