@@ -19,11 +19,10 @@ function AnimatedCounter({
   suffix: string;
   inView: boolean;
 }) {
-  // Real number on the server and without motion; count up only when it scrolls into view.
-  const [count, setCount] = useState(value);
+  const [count, setCount] = useState(0);
 
   useEffect(() => {
-    if (!inView || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (!inView) return;
     const duration = 1500;
     const steps = 40;
     const stepDuration = duration / steps;

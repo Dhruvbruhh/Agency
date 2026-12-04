@@ -19,47 +19,28 @@ export interface ShowreelProject extends Omit<ProjectCard, "previewUrl">, Showre
 
 const FACTS: ShowreelFacts[] = [
   {
-    slug: "twoplus",
-    tagline: "Gym management for independent gyms",
+    slug: "ramagya-sports-academy",
+    tagline: "Noida multi-sport academy platform",
     summary:
-      "TwoPlus is a gym management workspace for independent gyms in India — members, memberships, payments, attendance, and payroll in one app designed to run on a phone at the front desk.",
+      "Marketing and lead-gen site for Ramagya Sports Academy — deep sports navigation, appointment booking, payment hand-off, and a content program covering blogs, events, and achievements.",
     highlights: [
-      "Member management and quick phone-first check-ins",
-      "Memberships, renewal payments, and attendance tracking",
-      "Trainer payroll in the same workspace",
-      "Live product site handing straight into the app",
+      "Mega-menu across indoor and outdoor sports programs",
+      "Calendly staff appointment booking and external Pay & Play checkout",
+      "Enquiry form with sport multi-select and source attribution",
+      "Blog, events, and achievements sitemaps (content-managed publishing)",
+      "Hero video carousel with DigitalOcean Spaces CDN delivery",
+      "GA4 analytics and schema.org structured data",
     ],
-    tech: ["Vite", "React", "Supabase", "Phone-first responsive UI"],
-    accent: "#16A34A",
-    previewMode: "screenshot",
-  },
-  {
-    slug: "seven-greens",
-    tagline: "Solar EPC for Seven Greens",
-    summary:
-      "ISO 9001:2015 certified solar EPC company in Mumbai — a website covering rooftop net metering, solar street lights, water heaters, and LED retrofits across residential, industrial, education, and government sectors.",
-    highlights: [
-      "Sector-based project showcase with live installation photos",
-      "Reviews wall pulling from Google and JustDial",
-      "Quote form, WhatsApp contact, and free-site-visit CTA",
-      "SEO-friendly server-rendered pages with structured data",
+    tech: [
+      "Next.js App Router",
+      "Tailwind CSS",
+      "Swiper",
+      "Lenis",
+      "Cloudflare",
+      "DigitalOcean Spaces",
+      "Google Analytics 4",
     ],
-    tech: ["SSR SEO", "Schema.org structured data", "Lead-capture forms", "WhatsApp integration"],
-    accent: "#16A34A",
-    previewMode: "screenshot",
-  },
-  {
-    slug: "quintelist",
-    tagline: "AI-powered lead generation workspace",
-    summary:
-      "Quintelist is an AI-powered lead generation product with an authenticated workspace where teams sign in to organize, qualify, and act on their leads.",
-    highlights: [
-      "Focused product landing page",
-      "Clear sign-in and sign-up flow",
-      "AI-powered pipeline for managing leads",
-    ],
-    tech: ["Authentication", "Responsive app UI", "AI-powered lead pipeline"],
-    accent: "#8B5CF6",
+    accent: "#DC2626",
     previewMode: "screenshot",
   },
   {
@@ -159,20 +140,6 @@ const FACTS: ShowreelFacts[] = [
     accent: "#3B82F6",
     previewMode: "screenshot",
   },
-  {
-    slug: "exyo",
-    tagline: "Personal streaming platform",
-    summary:
-      "EXYO is a personal streaming platform built on Stremio — movies, TV shows, anime, and documentaries in one clean, fast interface.",
-    highlights: [
-      "Unified catalog across movies, TV, anime, and documentaries",
-      "Powered by the Stremio ecosystem",
-      "Responsive single-page app with snappy navigation",
-    ],
-    tech: ["Vite", "React", "Stremio", "Responsive SPA"],
-    accent: "#E50914",
-    previewMode: "screenshot",
-  },
 ];
 
 function displayUrl(url: string): string {
@@ -206,7 +173,6 @@ export function buildShowreelProjects(
       previewMode: facts.previewMode,
       previewUrl: previews[project.slug] ?? null,
       displayUrl: displayUrl(project.url),
-      blocksFraming: project.blocksFraming,
     };
   });
 }

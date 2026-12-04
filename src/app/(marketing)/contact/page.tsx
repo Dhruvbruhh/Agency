@@ -4,11 +4,11 @@ import GlobeDemo from "@/components/globe-demo";
 import { ContactCrtWarp } from "@/components/marketing/contact-crt-warp";
 
 export const metadata: Metadata = {
-  title: "Contact",
+  title: "Contact — Start Your Web Development Project | VENTRIEE",
   description:
-    "Ready to build your website? Contact Ventriee for a free consultation. We build websites for gyms, schools, restaurants, startups, and local businesses.",
+    "Ready to build your website? Contact VENTRIEE for a free consultation. We build websites for gyms, schools, restaurants, startups, and local businesses.",
   openGraph: {
-    title: "Contact | Ventriee",
+    title: "Contact VENTRIEE",
     description: "Start your web development project today.",
   },
 };

@@ -11,100 +11,35 @@ export interface CaseStudy {
 }
 
 export const CASE_STUDIES: Record<string, CaseStudy> = {
-  twoplus: {
+  "ramagya-sports-academy": {
     intro:
-      "TwoPlus is a gym management workspace built for independent gyms in India — members, memberships, payments, attendance, and payroll handled from one app made to work on a phone at the front desk.",
+      "An enterprise-grade web presence for one of India's leading sports academies — structured for scale, built for coaches, parents, and athletes alike.",
     sections: [
       {
         badge: "Brief",
-        title: "Run a gym from the front desk.",
+        title: "A digital home worthy of the academy.",
         paragraphs: [
-          "Independent gyms juggle memberships, renewal payments, daily attendance, and trainer payroll across spreadsheets and paper. TwoPlus pulls all of it into a single workspace.",
-          "The product is built for the operator standing at the front desk — everything reachable on a phone, mid-conversation, without switching apps.",
+          "Ramagya Sports Academy needed more than a brochure site. Programs, squads, facilities, and achievements all had to live in one place — easy to browse on a phone from the sidelines, credible enough for partnerships and press.",
+          "The brief called for a modern interface backed by a CMS the academy team could actually run, without calling a developer every time a schedule changed.",
         ],
       },
       {
         badge: "Approach",
-        title: "One workspace, phone-first.",
+        title: "Information architecture first, polish second.",
         paragraphs: [
-          "The design treats a 10-second check-in as the primary interaction: find the member, mark attendance, and get back to the counter. Memberships and payments follow the same quick rhythm.",
-          "Data stays in one place — members, plans, payments, attendance, and payroll — so nothing needs re-keying between systems.",
+          "We mapped the journeys that matter — a parent evaluating programs, an athlete checking training tracks, a partner scanning results — and built the navigation and page templates around those goals.",
+          "A component-driven UI system kept the experience consistent across long content pages, while the CMS layer let the academy publish updates, galleries, and announcements independently.",
         ],
       },
       {
         badge: "Outcome",
-        title: "A product for independent gyms.",
+        title: "Live, modern, and maintainable.",
         paragraphs: [
-          "TwoPlus ships as a live web app for Indian independent gyms, focused on the operational core of running a gym rather than administrative overhead.",
+          "The site launched with a clean, contemporary interface and a content model the academy controls day to day. Program discovery is straightforward, the brand reads at enterprise level, and the platform is ready to grow with new sports and seasons.",
         ],
       },
     ],
-    techStack: ["Vite", "React", "Supabase", "Phone-first UI"],
-  },
-  "seven-greens": {
-    intro:
-      "A website for Seven Greens Solar Systems, an ISO 9001:2015 certified solar EPC company in Mumbai — covering everything from rooftop net metering for societies to solar street lights, water heaters, and LED retrofits.",
-    sections: [
-      {
-        badge: "Brief",
-        title: "Give a solar EPC brand authority online.",
-        paragraphs: [
-          "Seven Greens engineers and installs solar systems for homes, societies, factories, and government campuses. The site had to carry the proof — installed capacity, sector experience, and customer reviews — and turn it into enquiries.",
-          "It also had to serve as a lead-generation channel with quote requests flowing directly to the team.",
-        ],
-      },
-      {
-        badge: "Approach",
-        title: "Show the work and make contact easy.",
-        paragraphs: [
-          "We structured the site around the sectors Seven Greens serves — real estate, industrial, education, and government — each backed by photos from live installations.",
-          "Reviews from Google and JustDial give social proof, while a dedicated quote form, WhatsApp contact, and a free-site-visit call-to-action keep the path to an enquiry short.",
-        ],
-      },
-      {
-        badge: "Outcome",
-        title: "A credible, enquiry-ready site.",
-        paragraphs: [
-          "Seven Greens now has a live, SEO-friendly presence that documents 100MW+ of commissioned capacity and routes quote requests straight to the team, backed by an ISO certification badge and a strong reviews wall.",
-        ],
-      },
-    ],
-    techStack: [
-      "SSR SEO",
-      "Schema.org structured data",
-      "Lead-capture forms",
-      "WhatsApp integration",
-    ],
-  },
-  quintelist: {
-    intro:
-      "Quintelist is an AI-powered lead generation product with a dedicated sign-in workspace where teams log in to organize, qualify, and act on their leads.",
-    sections: [
-      {
-        badge: "Brief",
-        title: "A workspace purpose-built for leads.",
-        paragraphs: [
-          "Quintelist focuses on one job — lead generation. The public face is a focused product site that hands off into an authenticated application workspace.",
-          "Rather than burying the tool in marketing pages, the site leads users straight to a sign-in screen, making the product the destination.",
-        ],
-      },
-      {
-        badge: "Approach",
-        title: "Keep the path to the product clear.",
-        paragraphs: [
-          "We kept the marketing surface minimal and put authentication front and center, so existing users land in their leads with a single click.",
-          "A clean, distraction-free login and sign-up flow supports both new accounts and returning users.",
-        ],
-      },
-      {
-        badge: "Outcome",
-        title: "Live and ready for users.",
-        paragraphs: [
-          "Quintelist is live as an AI lead generation product with a working account system and workspace — the entry point to managing a pipeline of leads.",
-        ],
-      },
-    ],
-    techStack: ["Authentication", "Responsive app UI", "AI-powered lead pipeline"],
+    techStack: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "CMS"],
   },
   "gym-56": {
     intro:
@@ -225,36 +160,6 @@ export const CASE_STUDIES: Record<string, CaseStudy> = {
       },
     ],
     techStack: ["Vite", "React", "TanStack Query", "Radix UI", "Vercel"],
-  },
-  exyo: {
-    intro:
-      "EXYO is a personal streaming platform built on Stremio, bringing movies, TV shows, anime, and documentaries together under one clean interface.",
-    sections: [
-      {
-        badge: "Brief",
-        title: "Stream everything without the clutter.",
-        paragraphs: [
-          "EXYO unifies movies, TV shows, anime, and documentaries into a single personal streaming hub. The goal is a fast, focused way to browse and play content without jumping between services.",
-          "The platform leans on Stremio's ecosystem to aggregate content into one searchable library.",
-        ],
-      },
-      {
-        badge: "Approach",
-        title: "A fast, app-like front end.",
-        paragraphs: [
-          "We built EXYO as a responsive single-page app tuned for snappy navigation across large catalogs, with a streaming-brand visual identity.",
-          "The interface prioritizes discovery — clear categories and a single search point — so content is a tap away.",
-        ],
-      },
-      {
-        badge: "Outcome",
-        title: "A live streaming platform.",
-        paragraphs: [
-          "EXYO is live as a personal streaming platform, ready for users to browse and play their favorite movies, shows, anime, and documentaries.",
-        ],
-      },
-    ],
-    techStack: ["Vite", "React", "Stremio", "Responsive SPA"],
   },
 };
 

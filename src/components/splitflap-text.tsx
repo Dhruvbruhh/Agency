@@ -33,17 +33,13 @@ export function SplitFlapText({
   const ref = useRef<HTMLDivElement>(null);
   const isInView = useInView(ref, { once: true, margin: "-80px" });
   const startedRef = useRef(false);
-  // Final text on first render (server + hydration), scramble only after mount.
-  const [chars, setChars] = useState<string[]>(() => text.split(""));
+  const [chars, setChars] = useState<string[]>(() => text.split("").map(() => randomChar()));
 
   useEffect(() => {
     if (!isInView || startedRef.current) return;
     startedRef.current = true;
 
     const target = text.split("");
-
-    // Reveal the scramble from underneath: kick off from random chars, then flip to target.
-    setChars(target.map(() => randomChar()));
 
     target.forEach((_char, index) => {
       const entryDelay = index * staggerDelay;

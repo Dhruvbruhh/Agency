@@ -130,7 +130,13 @@ function ProjectCopy({ project, index }: { project: ShowreelProject; index: numb
   );
 }
 
-function StaticShowreelCard({ project, index }: { project: ShowreelProject; index: number }) {
+function StaticShowreelCard({
+  project,
+  index,
+}: {
+  project: ShowreelProject;
+  index: number;
+}) {
   return (
     <motion.article
       initial={{ opacity: 0, y: 32 }}
@@ -146,8 +152,6 @@ function StaticShowreelCard({ project, index }: { project: ShowreelProject; inde
         <LivePreview
           url={project.url}
           title={project.name}
-          previewUrl={project.previewUrl}
-          frameSafe={!project.blocksFraming}
           className="lg:sticky lg:top-28"
         />
       </div>
@@ -211,7 +215,7 @@ export function ShowreelSection({
             <h2 className="mt-3 font-sans text-[clamp(1.75rem,3vw+0.5rem,3.75rem)] font-medium tracking-tight text-almost-white">
               {title}
             </h2>
-            <p className="mt-2 font-sans text-[clamp(0.9375rem,1vw+0.25rem,1.125rem)] text-almost-white/70">
+            <p className="mt-2 font-sans text-[clamp(0.9375rem,1vw+0.25rem,1.125rem)] text-steel">
               {description}
             </p>
           </motion.div>
@@ -264,8 +268,6 @@ export function ShowreelSection({
                           <LivePreview
                             url={project.url}
                             title={project.name}
-                            previewUrl={project.previewUrl}
-                            frameSafe={!project.blocksFraming}
                             fill
                             className="h-full"
                           />
@@ -280,7 +282,7 @@ export function ShowreelSection({
                 className="flex shrink-0 items-center gap-2 overflow-x-auto border-t border-white/[0.06] py-4"
                 aria-label="Showreel projects"
               >
-                <span className="mr-2 hidden shrink-0 items-center gap-2 font-mono text-[10px] uppercase tracking-[1.6px] text-steel sm:flex">
+                <span className="mr-2 hidden shrink-0 items-center gap-2 font-mono text-[10px] uppercase tracking-[1.6px] text-graphite sm:flex">
                   <MonitorPlay className="size-3.5 text-signal-violet" />
                   Index
                 </span>
@@ -324,7 +326,7 @@ export function ShowreelSection({
                       }}
                     />
                   </div>
-                  <span className="font-mono text-[10px] text-steel">
+                  <span className="font-mono text-[10px] text-graphite">
                     {String(activeIndex + 1).padStart(2, "0")}/
                     {String(projects.length).padStart(2, "0")}
                   </span>
