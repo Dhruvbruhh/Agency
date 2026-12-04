@@ -1,7 +1,6 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { RadialGlow } from "./section-backdrops";
 
 interface Testimonial {
   _id: string;
@@ -86,8 +85,7 @@ export function TestimonialsSection({ testimonials }: TestimonialsSectionProps) 
 
 function TestimonialsContent({ testimonials }: { testimonials: Testimonial[] }) {
   return (
-    <section className="relative mx-auto max-w-[1280px] px-5 py-[80px] lg:py-[128px]">
-      <RadialGlow />
+    <section className="mx-auto max-w-[1280px] px-4 py-[64px] sm:px-6 md:py-[80px] lg:py-[120px]">
       <div className="mb-10 max-w-2xl md:mb-16">
         <p className="font-mono text-[11px] uppercase tracking-[1.8px] text-signal-violet">
           Client Stories

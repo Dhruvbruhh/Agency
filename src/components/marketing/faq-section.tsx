@@ -3,7 +3,6 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { ChevronDown } from "lucide-react";
-import { GridFloor } from "./section-backdrops";
 
 interface FAQ {
   _id: string;
@@ -53,9 +52,8 @@ export function FAQSection({ faqs }: FAQSectionProps) {
   const items = faqs.length > 0 ? faqs : defaultFAQs;
 
   return (
-    <section className="relative bg-near-black py-[80px] lg:py-[128px]">
-      <GridFloor />
-      <div className="mx-auto max-w-[1280px] px-5">
+    <section className="bg-near-black py-[64px] md:py-[80px] lg:py-[120px]">
+      <div className="mx-auto max-w-[1280px] px-4 sm:px-6">
         <div className="mb-10 max-w-2xl md:mb-16">
           <p className="font-mono text-[11px] uppercase tracking-[1.8px] text-signal-violet">
             Questions

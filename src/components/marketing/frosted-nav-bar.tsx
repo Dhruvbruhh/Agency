@@ -8,7 +8,8 @@ import { motion, AnimatePresence } from "framer-motion";
 import { NAV_LINKS, GOOGLE_FORM_URL } from "@/lib/constants";
 import { Logo } from "@/components/logo";
 
-const INSTAGRAM_URL = "https://www.instagram.com/ventriee.in?stkn=ZDNlZDc0MzIxNw==";
+const INSTAGRAM_URL =
+  "https://www.instagram.com/ventriee.in?stkn=ZDNlZDc0MzIxNw==";
 const LINKEDIN_URL = "https://www.linkedin.com/in/ventriee-weblabs-97632a421/";
 
 interface NavLink {
@@ -92,93 +93,98 @@ export function FrostedNavBar({
   const isActive = (href: string) => pathname === href;
 
   return (
-    <header className="fixed top-0 right-0 left-0 z-50">
-      {/* Centered floating frosted pill */}
-      <div className="px-3 pt-3 sm:px-4 sm:pt-4">
-        <div
-          className={`
-            relative mx-auto flex h-14 w-full max-w-[920px] items-center gap-8 rounded-full border pr-8 pl-20 backdrop-blur-xl transition-all duration-300 sm:gap-12
-            ${
-              scrolled
-                ? "border-white/[0.1] bg-black/50 shadow-[0_8px_40px_rgba(0,0,0,0.5)]"
-                : "border-white/[0.08] bg-black/30"
-            }
-          `}
+    <header
+      className="fixed top-0 right-0 left-0 z-50"
+      style={{ height: "clamp(64px, 8vw, 72px)" }}
+    >
+      <div
+        aria-hidden
+        className={`absolute inset-0 transition-all duration-300 ${
+          scrolled
+            ? "shadow-[0_1px_12px_rgba(0,0,0,0.3)] border-b border-white/[0.06]"
+            : "border-b border-transparent"
+        }`}
+        style={{
+          background: "rgba(9, 9, 9, 0.75)",
+          backdropFilter: "blur(12px)",
+          WebkitBackdropFilter: "blur(12px)",
+        }}
+      />
+      <div className="relative mx-auto flex h-full max-w-[1280px] items-center px-4 sm:px-6">
+        {/* Logo */}
+        <Link href="/" className="shrink-0 transition-opacity hover:opacity-85" aria-label="Home">
+          <Logo size="md" className="hidden sm:inline-flex" />
+          <Logo size="sm" className="sm:hidden" />
+        </Link>
+
+        {/* Desktop nav */}
+        <nav
+          className="mx-auto hidden items-center justify-center gap-8 md:flex lg:gap-9"
+          aria-label="Main navigation"
         >
-          {/* Logo */}
-          <Link href="/" className="shrink-0 transition-opacity hover:opacity-85" aria-label="Home">
-            <Logo size="sm" />
-          </Link>
+          {links.map((link) => {
+            const active = isActive(link.href);
+            return (
+              <Link
+                key={link.href}
+                href={link.href}
+                className={`group relative font-sans text-[13px] font-medium transition-all duration-200 ${
+                  active ? "text-almost-white" : "text-steel hover:text-almost-white"
+                }`}
+              >
+                {link.label}
+                <span
+                  className="absolute -bottom-1.5 left-1/2 h-px bg-signal-violet transition-all duration-200 -translate-x-1/2"
+                  style={{
+                    width: active ? "100%" : "0%",
+                    opacity: active ? 1 : 0,
+                  }}
+                />
+                {!active && (
+                  <span className="absolute -bottom-1.5 left-1/2 h-px w-0 bg-signal-violet transition-all duration-200 group-hover:w-full -translate-x-1/2" />
+                )}
+              </Link>
+            );
+          })}
+        </nav>
 
-          {/* Desktop nav */}
-          <nav
-            className="hidden flex-1 items-center justify-center gap-24 md:flex lg:gap-32"
-            aria-label="Main navigation"
-          >
-            {links.map((link) => {
-              const active = isActive(link.href);
-              return (
-                <Link
-                  key={link.href}
-                  href={link.href}
-                  className={`group relative font-sans text-[13px] font-medium transition-all duration-200 ${
-                    active ? "text-almost-white" : "text-steel hover:text-almost-white"
-                  }`}
-                >
-                  {link.label}
-                  <span
-                    className="absolute -bottom-1.5 left-1/2 h-px bg-signal-violet transition-all duration-200 -translate-x-1/2"
-                    style={{
-                      width: active ? "100%" : "0%",
-                      opacity: active ? 1 : 0,
-                    }}
-                  />
-                  {!active && (
-                    <span className="absolute -bottom-1.5 left-1/2 h-px w-0 bg-signal-violet transition-all duration-200 group-hover:w-full -translate-x-1/2" />
-                  )}
-                </Link>
-              );
-            })}
-          </nav>
+        {/* Desktop CTA */}
+        <a
+          href={ctaHref}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="ml-auto hidden h-[50px] items-center justify-center gap-2 whitespace-nowrap rounded-full bg-gradient-to-r from-signal-violet to-[#8b3fdb] px-7 font-sans text-sm font-medium text-almost-white shadow-[0_0_0px_rgba(175,80,255,0)] transition-all duration-200 hover:scale-[1.03] hover:shadow-[0_0_24px_rgba(175,80,255,0.4)] md:inline-flex"
+        >
+          {ctaLabel}
+          <ArrowRight className="size-3.5 transition-all duration-200 group-hover:translate-x-0.5" />
+        </a>
 
-          {/* Desktop CTA */}
-          <a
-            href={ctaHref}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="ml-auto hidden h-10 items-center justify-center gap-2 whitespace-nowrap rounded-full bg-gradient-to-r from-signal-violet to-[#8b3fdb] px-5 font-sans text-sm font-medium text-almost-white shadow-[0_0_0px_rgba(175,80,255,0)] transition-all duration-200 hover:scale-[1.03] hover:shadow-[0_0_24px_rgba(175,80,255,0.4)] md:inline-flex"
-          >
-            {ctaLabel}
-            <ArrowRight className="size-3.5 transition-all duration-200 group-hover:translate-x-0.5" />
-          </a>
-
-          {/* Hamburger */}
-          <button
-            type="button"
-            className="relative z-[60] ml-auto flex size-10 items-center justify-center md:hidden"
-            onClick={() => setMobileOpen(!mobileOpen)}
-            aria-label={mobileOpen ? "Close menu" : "Open menu"}
-            aria-expanded={mobileOpen}
-          >
-            <div className="relative flex size-5 items-center justify-center">
-              <motion.span
-                className="absolute block h-[1.5px] w-5 rounded-full bg-almost-white"
-                animate={mobileOpen ? { rotate: 45, y: 0 } : { rotate: 0, y: -4 }}
-                transition={{ duration: 0.2 }}
-              />
-              <motion.span
-                className="absolute block h-[1.5px] w-5 rounded-full bg-almost-white"
-                animate={mobileOpen ? { opacity: 0, x: -8 } : { opacity: 1, x: 0 }}
-                transition={{ duration: 0.15 }}
-              />
-              <motion.span
-                className="absolute block h-[1.5px] w-5 rounded-full bg-almost-white"
-                animate={mobileOpen ? { rotate: -45, y: 0 } : { rotate: 0, y: 4 }}
-                transition={{ duration: 0.2 }}
-              />
-            </div>
-          </button>
-        </div>
+        {/* Hamburger */}
+        <button
+          type="button"
+          className="relative z-[60] ml-auto flex size-10 items-center justify-center md:hidden"
+          onClick={() => setMobileOpen(!mobileOpen)}
+          aria-label={mobileOpen ? "Close menu" : "Open menu"}
+          aria-expanded={mobileOpen}
+        >
+          <div className="relative flex size-5 items-center justify-center">
+            <motion.span
+              className="absolute block h-[1.5px] w-5 rounded-full bg-almost-white"
+              animate={mobileOpen ? { rotate: 45, y: 0 } : { rotate: 0, y: -4 }}
+              transition={{ duration: 0.2 }}
+            />
+            <motion.span
+              className="absolute block h-[1.5px] w-5 rounded-full bg-almost-white"
+              animate={mobileOpen ? { opacity: 0, x: -8 } : { opacity: 1, x: 0 }}
+              transition={{ duration: 0.15 }}
+            />
+            <motion.span
+              className="absolute block h-[1.5px] w-5 rounded-full bg-almost-white"
+              animate={mobileOpen ? { rotate: -45, y: 0 } : { rotate: 0, y: 4 }}
+              transition={{ duration: 0.2 }}
+            />
+          </div>
+        </button>
       </div>
 
       {/* Mobile menu overlay */}

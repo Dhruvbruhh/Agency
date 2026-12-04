@@ -1,30 +1,20 @@
+import type { ButtonHTMLAttributes } from "react";
 import { cn } from "@/lib/utils";
 
-interface GhostPillButtonProps {
+interface GhostPillButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
   children: React.ReactNode;
-  className?: string;
-  href?: string;
-  type?: "button" | "submit" | "reset";
-  onClick?: () => void;
-  "aria-label"?: string;
 }
 
-export function GhostPillButton({ children, className, href, ...props }: GhostPillButtonProps) {
-  const classes = cn(
-    "inline-flex h-48 items-center justify-center gap-2 whitespace-nowrap rounded-full border border-white/[0.14] bg-white/[0.04] px-24 font-sans text-sm font-medium text-almost-white/90 backdrop-blur-md transition-colors hover:border-white/30 hover:text-almost-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-signal-violet/60",
-    className,
-  );
-
-  if (href) {
-    return (
-      <a href={href} className={classes} {...props}>
-        {children}
-      </a>
-    );
-  }
-
+export function GhostPillButton({ children, className, ...props }: GhostPillButtonProps) {
   return (
-    <button className={classes} {...props}>
+    <button
+      className={cn(
+        "rounded-[1584px] px-5 py-2.5 font-sans text-sm text-almost-white transition-opacity hover:opacity-80",
+        className,
+      )}
+      style={{ background: "rgba(237, 195, 196, 0.05)" }}
+      {...props}
+    >
       {children}
     </button>
   );

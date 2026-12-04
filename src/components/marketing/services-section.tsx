@@ -1,13 +1,11 @@
 "use client";
 
+import { motion } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
 import Link from "next/link";
 import { Code2, Layers, Smartphone, Sparkles, Palette, Zap, Globe, Wrench } from "lucide-react";
 import CardSwap, { Card } from "@/components/card-swap";
 import ExpandableProfileCard from "@/components/ui/expandable-profile-card";
-import { Reveal, RevealStagger, RevealItem } from "./reveal";
-import { SpotlightCard } from "./spotlight-card";
-import { GridFloor } from "./section-backdrops";
 
 const services = [
   {
@@ -70,9 +68,8 @@ const services = [
 
 export function ServicesSection() {
   return (
-    <section className="relative mx-auto max-w-[1280px] px-5 py-[80px] lg:py-[128px]">
-      <GridFloor />
-      <Reveal className="mb-12 flex items-start justify-between gap-12 lg:mb-16">
+    <section className="mx-auto max-w-[1280px] px-4 sm:px-6 py-[64px] sm:py-[80px] lg:py-[120px]">
+      <div className="mb-12 flex items-start justify-between gap-12 lg:mb-16">
         <div className="max-w-2xl">
           <p className="font-mono text-[11px] uppercase tracking-[1.8px] text-signal-violet">
             Capabilities
@@ -242,10 +239,10 @@ export function ServicesSection() {
             </Card>
           </CardSwap>
         </div>
-      </Reveal>
+      </div>
 
-      <RevealStagger className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 lg:gap-6">
-        {services.map((service) => {
+      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 lg:gap-6">
+        {services.map((service, i) => {
           const Icon = service.icon;
           const techTags = (
             <div className="flex flex-wrap gap-1.5 sm:gap-2">
@@ -260,43 +257,47 @@ export function ServicesSection() {
             </div>
           );
           return (
-            <RevealItem key={service.title} className="h-full">
-              <SpotlightCard className="h-full">
-                <ExpandableProfileCard
-                  layoutKey={`service-${service.title}`}
-                  eyebrow="Capability"
-                  title={service.title}
-                  icon={<Icon />}
-                  compact
-                  preview={
-                    <p className="line-clamp-2 font-sans text-sm leading-relaxed text-steel">
-                      {service.description}
-                    </p>
-                  }
-                  content={
-                    <div className="flex flex-col gap-6">
-                      <p className="text-almost-white/80">{service.description}</p>
-                      <div>
-                        <h4 className="mb-3 font-sans text-sm font-medium text-almost-white">
-                          Tech Stack
-                        </h4>
-                        {techTags}
-                      </div>
-                      <Link
-                        href="/services"
-                        className="inline-flex items-center gap-1.5 font-sans text-sm text-signal-violet transition-transform hover:translate-x-0.5"
-                      >
-                        Learn More
-                        <ArrowUpRight className="size-3.5" />
-                      </Link>
+            <motion.div
+              key={service.title}
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: "-50px" }}
+              transition={{ duration: 0.4, delay: (i % 3) * 0.1 }}
+            >
+              <ExpandableProfileCard
+                layoutKey={`service-${service.title}`}
+                eyebrow="Capability"
+                title={service.title}
+                icon={<Icon />}
+                compact
+                preview={
+                  <p className="line-clamp-2 font-sans text-sm leading-relaxed text-steel">
+                    {service.description}
+                  </p>
+                }
+                content={
+                  <div className="flex flex-col gap-6">
+                    <p className="text-almost-white/80">{service.description}</p>
+                    <div>
+                      <h4 className="mb-3 font-sans text-sm font-medium text-almost-white">
+                        Tech Stack
+                      </h4>
+                      {techTags}
                     </div>
-                  }
-                />
-              </SpotlightCard>
-            </RevealItem>
+                    <Link
+                      href="/services"
+                      className="inline-flex items-center gap-1.5 font-sans text-sm text-signal-violet transition-transform hover:translate-x-0.5"
+                    >
+                      Learn More
+                      <ArrowUpRight className="size-3.5" />
+                    </Link>
+                  </div>
+                }
+              />
+            </motion.div>
           );
         })}
-      </RevealStagger>
+      </div>
     </section>
   );
 }
