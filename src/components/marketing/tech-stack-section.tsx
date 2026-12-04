@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
+import { GridFloor } from "./section-backdrops";
 
 const techStack = [
   "Next.js",
@@ -19,8 +20,9 @@ const techStack = [
 
 export function TechStackSection() {
   return (
-    <section className="bg-near-black py-[64px] md:py-[80px] lg:py-[120px]">
-      <div className="mx-auto max-w-[1280px] px-4 sm:px-6">
+    <section className="relative bg-near-black py-[80px] lg:py-[128px]">
+      <GridFloor />
+      <div className="mx-auto max-w-[1280px] px-5">
         <div className="mb-10 text-center md:mb-16">
           <p className="font-mono text-[11px] uppercase tracking-[1.8px] text-signal-violet">
             Our Tools

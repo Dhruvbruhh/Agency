@@ -6,6 +6,9 @@ import { ArrowRight } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { SplitFlapText } from "@/components/splitflap-text";
 import MagnetLines from "@/components/magnet-lines";
+import { Reveal } from "./reveal";
+import { SpotlightCard } from "./spotlight-card";
+import { RadialGlow } from "./section-backdrops";
 
 interface StepPart {
   text: string;
@@ -389,7 +392,8 @@ export function ProcessSection() {
   }, [prefersReducedMotion]);
 
   return (
-    <section className="relative w-full overflow-hidden bg-near-black py-[64px] md:py-[80px] lg:py-[120px]">
+    <section className="relative w-full overflow-hidden bg-near-black py-[80px] lg:py-[128px]">
+      <RadialGlow />
       <div className="pointer-events-none absolute left-0 top-1/2 z-0 -translate-y-1/2 opacity-[0.03] max-md:hidden">
         <MagnetLines
           rows={7}
@@ -401,8 +405,8 @@ export function ProcessSection() {
           baseAngle={0}
         />
       </div>
-      <div className="relative z-10 mx-auto max-w-[1280px] px-4 sm:px-6">
-        <div className="mb-12 md:mb-20">
+      <div className="relative z-10 mx-auto max-w-[1280px] px-5">
+        <Reveal className="mb-12 md:mb-20">
           <SplitFlapText
             text="OUR PROCESS"
             as="p"
@@ -418,19 +422,20 @@ export function ProcessSection() {
             <br />
             every step is intentional.
           </h2>
-        </div>
+        </Reveal>
 
         <div className="space-y-3 sm:space-y-4">
           {STEPS.map((step, i) => (
-            <StepCard
-              key={step.num}
-              step={step}
-              index={i}
-              isExpanded={expandedIndex === i}
-              onToggle={() => setExpandedIndex(expandedIndex === i ? null : i)}
-              prefersReducedMotion={!!prefersReducedMotion}
-              animDuration={animDuration}
-            />
+            <SpotlightCard key={step.num} className="border-transparent bg-transparent">
+              <StepCard
+                step={step}
+                index={i}
+                isExpanded={expandedIndex === i}
+                onToggle={() => setExpandedIndex(expandedIndex === i ? null : i)}
+                prefersReducedMotion={!!prefersReducedMotion}
+                animDuration={animDuration}
+              />
+            </SpotlightCard>
           ))}
         </div>
       </div>
