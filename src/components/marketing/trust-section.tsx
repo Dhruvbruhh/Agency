@@ -2,7 +2,6 @@
 
 import { motion, useInView } from "framer-motion";
 import { useRef, useEffect, useState } from "react";
-import { GridFloor } from "./section-backdrops";
 
 const stats = [
   { value: 12, suffix: "+", label: "Projects Delivered" },
@@ -55,8 +54,10 @@ export function TrustSection() {
   const inView = useInView(ref, { once: true, margin: "-100px" });
 
   return (
-    <section className="relative mx-auto max-w-[1280px] px-5 py-[80px] lg:py-[128px]" ref={ref}>
-      <GridFloor />
+    <section
+      className="mx-auto max-w-[1280px] px-4 py-[64px] sm:px-6 md:py-[80px] lg:py-[120px]"
+      ref={ref}
+    >
       <div className="grid grid-cols-2 gap-6 md:gap-8 lg:grid-cols-4">
         {stats.map((stat, i) => (
           <motion.div
