@@ -12,27 +12,11 @@ import {
   HelpCircle,
   Settings,
   LogOut,
-  Target,
-  KanbanSquare,
-  Users,
-  Building2,
-  FolderKanban,
-  FileSignature,
-  Receipt,
-  Library,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 const NAV_ITEMS = [
   { label: "Dashboard", href: "/admin/dashboard", icon: LayoutDashboard },
-  { label: "Leads", href: "/admin/leads", icon: Target },
-  { label: "Pipeline", href: "/admin/pipeline", icon: KanbanSquare },
-  { label: "Contacts", href: "/admin/contacts", icon: Users },
-  { label: "Companies", href: "/admin/companies", icon: Building2 },
-  { label: "Projects", href: "/admin/projects", icon: FolderKanban },
-  { label: "Proposals", href: "/admin/proposals", icon: FileSignature },
-  { label: "Invoices", href: "/admin/invoices", icon: Receipt },
-  { label: "Resources", href: "/admin/resources", icon: Library },
   { label: "Services", href: "/admin/services", icon: Briefcase },
   { label: "Case Studies", href: "/admin/case-studies", icon: FileText },
   { label: "Blog", href: "/admin/blog", icon: PenLine },

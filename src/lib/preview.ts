@@ -7,15 +7,7 @@ async function fetchOgImage(url: string): Promise<string | null> {
     if (!res.ok) return null;
     const html = await res.text();
     const match = html.match(/<meta[^>]+property=["']og:image["'][^>]+content=["']([^"']+)["']/i);
-    const raw = match?.[1] ?? null;
-    if (!raw) return null;
-    // Some sites publish a relative og:image; resolve it against the page origin.
-    try {
-      const absolute = new URL(raw, url).toString();
-      return /^https?:\/\//i.test(absolute) ? absolute : null;
-    } catch {
-      return null;
-    }
+    return match?.[1] ?? null;
   } catch {
     return null;
   }

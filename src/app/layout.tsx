@@ -36,11 +36,11 @@ const cendrickNode = localFont({
 
 export const metadata: Metadata = {
   title: {
-    default: "Ventriee — Web Development Agency",
-    template: "%s | Ventriee",
+    default: "VENTRIEE — Web Development Agency for Gyms, Schools, Restaurants & Local Businesses",
+    template: "%s | VENTRIEE",
   },
   description:
-    "Ventriee builds fast, modern websites for gyms, schools, restaurants, startups, clinics, hotels, and local businesses. Custom web development with Next.js, Tailwind CSS, and Framer Motion.",
+    "VENTRIEE builds fast, modern websites for gyms, schools, restaurants, startups, clinics, hotels, and local businesses. Custom web development with Next.js, Tailwind CSS, and Framer Motion.",
   icons: {
     icon: [
       { url: "/favicon.svg", type: "image/svg+xml" },
@@ -50,14 +50,13 @@ export const metadata: Metadata = {
     shortcut: "/favicon.svg",
   },
   openGraph: {
-    title: "Ventriee — Web Development Agency",
+    title: "VENTRIEE — Web Development Agency",
     description:
       "Fast, modern websites for gyms, schools, restaurants, startups, and local businesses.",
     url: "https://ventriee.in",
-    siteName: "Ventriee",
+    siteName: "VENTRIEE",
     locale: "en_IN",
     type: "website",
-    images: ["/logo.png"],
   },
   robots: {
     index: true,
@@ -104,7 +103,7 @@ export default function RootLayout({
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "ProfessionalService",
-              name: "Ventriee",
+              name: "VENTRIEE",
               description:
                 "Freelance web development agency building fast, modern websites for gyms, schools, restaurants, startups, clinics, hotels, and local businesses.",
               url: "https://ventriee.in",

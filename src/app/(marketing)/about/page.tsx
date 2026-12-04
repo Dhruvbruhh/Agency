@@ -3,11 +3,11 @@ import { AboutGradientWaves } from "@/components/marketing/about-gradient-waves"
 import { AboutDitherBg } from "@/components/marketing/about-dither-bg";
 
 export const metadata: Metadata = {
-  title: "About",
+  title: "About — Web Development Agency | VENTRIEE",
   description:
-    "Ventriee is a freelance web development agency based in India. We build fast, modern websites for gyms, schools, restaurants, and local businesses.",
+    "VENTRIEE is a freelance web development agency based in India. We build fast, modern websites for gyms, schools, restaurants, and local businesses.",
   openGraph: {
-    title: "About | Ventriee",
+    title: "About VENTRIEE",
     description: "Freelance web development agency building modern websites for businesses.",
   },
 };

@@ -15,7 +15,6 @@ const eslintConfig = defineConfig([
     ".wrangler/**",
     "next-env.d.ts",
     "prisma/migrations/**",
-    "convex/_generated/**",
   ]),
   {
     rules: {
